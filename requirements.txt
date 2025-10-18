@@ -1,0 +1,10 @@
+torch>=2.0
+torchvision
+ultralytics
+opencv-python
+pillow
+numpy
+pandas
+scikit-learn
+matplotlib
+tqdm

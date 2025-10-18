@@ -1,0 +1,5 @@
+train: C:/shite/Coding/Inter-IIT Tech 25/cv/2025_Karyogram_CV_Camp/dataset/images/train
+val: C:/shite/Coding/Inter-IIT Tech 25/cv/2025_Karyogram_CV_Camp/dataset/images/val
+
+nc: 1
+names: ['chromosome']
